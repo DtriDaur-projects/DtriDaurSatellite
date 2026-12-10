@@ -1,0 +1,16 @@
+configfile: "config/config.yaml"
+
+SPECIES = config.get("ASSEMBLIES")
+
+include: "rules/setup.smk"
+include: "rules/trf.smk"
+include: "rules/moddotplot-genome.smk"
+include: "rules/srf-genome.smk"
+
+
+
+rule all:
+    input:
+        collect(rules.trf2bed.output,species=SPECIES),
+        collect(rules.collect_moddotplots.output,species=SPECIES),
+        collect(rules.collect_srf_genome.input,species=SPECIES),

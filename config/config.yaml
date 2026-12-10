@@ -1,0 +1,16 @@
+ASSEMBLIES:
+  daur: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurAsmSpotCheck/results/final/daur_genome.fa
+  dtri: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurAsmSpotCheck/results/final/dtri_genome.fa
+  #dana: /projectsp/f_cee53_1/ellison_lab/matt/DtriDaurMain/GenomeAsmPaper/DtriDaurCID_cutrun/resources/DanaHiC1.fa
+
+# -----------------------------------------------------------------------------
+# SRF
+# -----------------------------------------------------------------------------
+
+# https://github.com/lh3/srf, commit e54ca8c
+# compilation requires zlib and works with my local HPC gcc, not the conda gcc,
+# so can be compiled after deactivating the base env
+SRF_BIN: /cache/home/mal456/repos/srf-rhel/srf
+
+# requires k8 - run in env that installs minimap2, for convenience
+SRFUTILS_JS: /cache/home/mal456/repos/srf-rhel/srfutils.js
